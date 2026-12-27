@@ -1,0 +1,32 @@
+[
+  {
+    "in_DaysText": "5",
+    "in_Balance": 21,
+    "in_Expected": "Approved|16"
+  },
+  {
+    "in_DaysText": "12",
+    "in_Balance": 12,
+    "in_Expected": "Approved|0"
+  },
+  {
+    "in_DaysText": "13",
+    "in_Balance": 12,
+    "in_Expected": "Rejected: not enough balance|"
+  },
+  {
+    "in_DaysText": "",
+    "in_Balance": 18,
+    "in_Expected": "Needs fixing: Days is missing"
+  },
+  {
+    "in_DaysText": "0",
+    "in_Balance": 9,
+    "in_Expected": "Needs fixing: Days is 0"
+  },
+  {
+    "in_DaysText": "15",
+    "in_Balance": 12,
+    "in_Expected": "Rejected: not enough balance|"
+  }
+]

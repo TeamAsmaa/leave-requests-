@@ -1,0 +1,26 @@
+{
+  "Settings": {
+    "logF_BusinessProcessName": "LeaveRequests",
+    "InputFilePath": "Data\\Input\\LeaveRequests_StoppedTest.xlsx",
+    "InputSheetName": "Requests",
+    "ResultsFilePath": "Data\\Output\\LeaveResults.xlsx",
+    "SmtpServer": "smtp.gmail.com",
+    "SmtpPort": 587,
+    "SummaryRecipient": "asmaaelbanna731@gmail.com",
+    "EmailSubject": "Leave requests summary",
+    "EmailCredentialName": "LeaveRequests_Email"
+  },
+  "Constants": {
+    "MaxRetryNumber": 1,
+    "MaxConsecutiveSystemExceptions": 2,
+    "ExScreenshotsFolderPath": "Exceptions_Screenshots",
+    "LogMessage_GetTransactionData": "Processing Transaction Number: ",
+    "LogMessage_GetTransactionDataError": "Error getting transaction data for Transaction Number: ",
+    "LogMessage_Success": "Transaction Successful.",
+    "LogMessage_BusinessRuleException": "Business rule exception.",
+    "LogMessage_ApplicationException": "System exception.",
+    "ExceptionMessage_ConsecutiveErrors": "Run stopped: too many requests failed in a row.",
+    "RetryNumberSetTransactionStatus": 2,
+    "ShouldMarkJobAsFaulted": true
+  }
+}
